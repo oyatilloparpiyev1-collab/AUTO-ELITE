@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTO ELITE — Premium Car Dealership</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Asosiy va Responsive CSS fayllar -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-crown"></i>
+                <span>AUTO <strong>ELITE</strong></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#cars" class="nav-link">Cars</a>
+                <a href="#brands" class="nav-link">Brands</a>
+                <a href="#compare" class="nav-link">Compare</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="openWishlistBtn" title="Sevimlilar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <a href="#compare" class="icon-btn" title="Taqqoslash">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <span class="badge" id="compareCount">0</span>
+                </a>
+                <button class="btn btn-gold btn-sm" id="navTestDriveBtn">Test Drive</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO CAROUSEL -->
+    <section class="hero" id="home">
+        <div class="hero-slider" id="heroSlider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <span class="hero-tag">LIMITED EDITION HYPERCAR</span>
+                    <h1 class="hero-title">BUGATTI CHIRON <br><span class="gold-text">SUPER SPORT</span></h1>
+                    <p class="hero-desc">1,600 ot kuchi, 440 km/s maksimal tezlik va muhandislik san'atining eng oliy cho'qqisi.</p>
+                    <div class="hero-btns">
+                        <a href="#cars" class="btn btn-gold">Katalogni ko'rish</a>
+                        <button class="btn btn-outline hero-td-btn" data-car="Bugatti Chiron Super Sport">Test Drive Band Qilish</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tag">ITALIAN MASTERPIECE</span>
+                    <h1 class="hero-title">FERRARI SF90 <br><span class="gold-text">STRADALE</span></h1>
+                    <p class="hero-desc">Gibrid V8 texnologiyasi va 2.5 soniyada 100 km/s tezlanish bilan yo'llar hukmdoriga aylaning.</p>
+                    <div class="hero-btns">
+                        <a href="#cars" class="btn btn-gold">Katalogni ko'rish</a>
+                        <button class="btn btn-outline hero-td-btn" data-car="Ferrari SF90 Stradale">Test Drive Band Qilish</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="hero-slide">
+                <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1519245659620-e859806a8d3b?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tag">PURE ADRENALINE</span>
+                    <h1 class="hero-title">LAMBORGHINI <br><span class="gold-text">REVUELTO V12</span></h1>
+                    <p class="hero-desc">1,015 ot kuchiga ega atmosferali V12 va uchta elektr motor uyg'unligi.</p>
+                    <div class="hero-btns">
+                        <a href="#cars" class="btn btn-gold">Katalogni ko'rish</a>
+                        <button class="btn btn-outline hero-td-btn" data-car="Lamborghini Revuelto">Test Drive Band Qilish</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="hero-slide">
+                <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tag">TRACK PRECISION</span>
+                    <h1 class="hero-title">PORSCHE 911 <br><span class="gold-text">GT3 RS</span></h1>
+                    <p class="hero-desc">Aerodinamik mukammallik va poyga trassalari uchun yaratilgan afsonaviy nemis muhandisligi.</p>
+                    <div class="hero-btns">
+                        <a href="#cars" class="btn btn-gold">Katalogni ko'rish</a>
+                        <button class="btn btn-outline hero-td-btn" data-car="Porsche 911 GT3 RS">Test Drive Band Qilish</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="slider-arrow prev" id="prevSlide" aria-label="Oldingi"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-arrow next" id="nextSlide" aria-label="Keyingi"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <!-- BRANDS SECTION -->
+    <section class="brands-section" id="brands">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">DUNYO BRENDLARI</span>
+                <h2 class="section-title">EKSLYUZIV <span class="gold-text">AVTOMOBIL BRENDLARI</span></h2>
+            </div>
+            <div class="brands-grid" id="brandsGrid">
+                <!-- JS orqali to'ldiriladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CARS CATALOG SECTION -->
+    <section class="catalog-section" id="cars">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">54 TA PREMIUM MODEL</span>
+                <h2 class="section-title">AVTOMOBILLAR <span class="gold-text">KATALOGI</span></h2>
+            </div>
+
+            <!-- Filter & Search Bar -->
+            <div class="filter-bar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Model, brend yoki motor bo'yicha qidirish...">
+                </div>
+
+                <div class="filter-controls">
+                    <select id="brandFilter" class="elite-select">
+                        <option value="all">Barcha Brendlar</option>
+                    </select>
+
+                    <select id="priceFilter" class="elite-select">
+                        <option value="all">Barcha Narxlar</option>
+                        <option value="0-150000">$150,000 gacha</option>
+                        <option value="150000-350000">$150,000 — $350,000</option>
+                        <option value="350000-700000">$350,000 — $700,000</option>
+                        <option value="700000-99999999">$700,000 dan yuqori</option>
+                    </select>
+
+                    <select id="sortFilter" class="elite-select">
+                        <option value="default">Saralash: Standart</option>
+                        <option value="price-asc">Narx: Arzondan qimmatga</option>
+                        <option value="price-desc">Narx: Qimmatdan arzonga</option>
+                        <option value="speed-desc">Tezlik: Eng yuqori</option>
+                        <option value="year-desc">Yil: Eng yangilari</option>
+                    </select>
+
+                    <button class="btn btn-outline btn-sm" id="resetFiltersBtn">Tozalash</button>
+                </div>
+            </div>
+
+            <div class="catalog-meta">
+                <p>Topildi: <strong id="resultsCount" class="gold-text">54</strong> ta avtomobil</p>
+            </div>
+
+            <!-- Cars Grid -->
+            <div class="cars-grid" id="carsGrid">
+                <!-- JS orqali 54 ta avtomobil yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARE SECTION -->
+    <section class="compare-section" id="compare">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">TEXNIK TAHLIL</span>
+                <h2 class="section-title">AVTOMOBILLARNI <span class="gold-text">TAQQOSLASH</span></h2>
+            </div>
+
+            <div class="compare-selectors">
+                <div class="compare-select-box">
+                    <label for="compareSelect1">1-Avtomobilni tanlang:</label>
+                    <select id="compareSelect1" class="elite-select"></select>
+                </div>
+                <div class="vs-badge">VS</div>
+                <div class="compare-select-box">
+                    <label for="compareSelect2">2-Avtomobilni tanlang:</label>
+                    <select id="compareSelect2" class="elite-select"></select>
+                </div>
+            </div>
+
+            <div class="compare-board" id="compareBoard">
+                <!-- JS orqali taqqoslash jadvali chiziladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT & STATS SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-subtitle">BIZ HAQIMIZDA</span>
+                    <h2 class="section-title">HASHAMAT VA TEZLIK <span class="gold-text">STANDARTI</span></h2>
+                    <p><strong>AUTO ELITE</strong> — dunyoning eng nufuzli avtomobil ishlab chiqaruvchilarining eksklyuziv va cheklangan nusxadagi modellarini taqdim etuvchi rasmiy premium avtosalon. Har bir avtomobil to'liq texnik ko'rikdan o'tgan, kafolatlangan va VIP mijozlar talabiga mos ravishda tayyorlangan.</p>
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check"></i> 100% original va sertifikatlangan avtomobillar</li>
+                        <li><i class="fa-solid fa-check"></i> Dunyo bo'ylab yopiq treylerda yetkazib berish</li>
+                        <li><i class="fa-solid fa-check"></i> Shaxsiy menejer va 24/7 VIP servis xizmati</li>
+                    </ul>
+                    <button class="btn btn-gold" id="aboutTestDriveBtn">Shaxsiy Konsultatsiya</button>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 class="stat-num" data-target="54">54+</h3>
+                        <p>Eksklyuziv Modellar</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-num" data-target="12">12</h3>
+                        <p>Top Jahon Brendlari</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-num" data-target="1450">1,450+</h3>
+                        <p>Mamnun VIP Mijozlar</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-num" data-target="15">15 Yil</h3>
+                        <p>Premium Tajriba</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="testimonials-wrapper">
+                <h3 class="testimonials-heading">MIJOZLARIMIZ <span class="gold-text">FIKRLARI</span></h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"AUTO ELITE orqali Ferrari F8 Tributo xarid qildim. Hujjatlashtirish va avtomobilni yetkazib berish eng yuqori darajada tashkil etilgan."</p>
+                        <div class="client-info">
+                            <strong>Sardor Karimov</strong>
+                            <span>Tadbirkor, Toshkent</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Test Drive xizmati juda qulay. Porsche 911 GT3 RS va Lamborghini Huracan STO modellarini solishtirib, o'zimga mosini tanladim."</p>
+                        <div class="client-info">
+                            <strong>Jahongir Aliyev</strong>
+                            <span>Investor, Dubai</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Rolls-Royce Ghost xaridida ko'rsatilgan VIP e'tibor va professionallik uchun rahmat. Haqiqiy premium avtosalon!"</p>
+                        <div class="client-info">
+                            <strong>Dilshod Rahimov</strong>
+                            <span>Kompaniya rahbari</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">BOG'LANISH</span>
+                <h2 class="section-title">VIP SHOWROOM <span class="gold-text">ALOQA</span></h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Showroom Manzili</h4>
+                            <p>Toshkent shahri, Amir Temur shoh ko'chasi, 108-uy</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>VIP Ishonch Telefoni</h4>
+                            <p>+998 (90) 999-00-01</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Elektron Pochta</h4>
+                            <p>vip@autoelite.uz</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <h4>Ish Vaqti</h4>
+                            <p>Har kuni: 09:00 — 22:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Xabar Yuborish</h3>
+                    <div class="form-group">
+                        <input type="text" id="contactName" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="contactPhone" placeholder="Telefon raqamingiz (+998...)" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contactMessage" rows="4" placeholder="Qaysi avtomobil sizni qiziqtirmoqda?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full">Xabarni Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <i class="fa-solid fa-crown"></i>
+                        <span>AUTO <strong>ELITE</strong></span>
+                    </a>
+                    <p>Dunyoning eng mashhur va nufuzli superkarlari hamda hashamatli avtomobillari makoni.</p>
+                    <div class="social-links">
+                        <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#contact" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Bo'limlar</h4>
+                    <a href="#home">Home</a>
+                    <a href="#cars">Cars Katalog</a>
+                    <a href="#brands">Brendlar</a>
+                    <a href="#compare">Taqqoslash</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Xizmatlar</h4>
+                    <a href="#cars" id="footerTestDriveLink">Test Drive</a>
+                    <a href="#about">VIP Kafolat</a>
+                    <a href="#contact">Trade-In Xizmati</a>
+                    <a href="#contact">Yetkazib Berish</a>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Yangiliklarga Obuna</h4>
+                    <p>Yangi kelgan eksklyuziv avtomobillar haqida birinchi bo'lib biling.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" placeholder="Email manzilingiz" required>
+                        <button type="submit" class="btn btn-gold"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 AUTO ELITE. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CAR DETAILS MODAL -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-backdrop" data-close="detailsModal"></div>
+        <div class="modal-dialog modal-lg">
+            <button class="modal-close" data-close="detailsModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="detailsModalBody">
+                <!-- JS orqali batafsil ma'lumot yuklanadi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- TEST DRIVE MODAL -->
+    <div class="modal" id="testDriveModal">
+        <div class="modal-backdrop" data-close="testDriveModal"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" data-close="testDriveModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <span class="section-subtitle">VIP TAJRIBA</span>
+                <h2 class="modal-title">TEST DRIVE <span class="gold-text">BUYURTMA QILISH</span></h2>
+                <form id="testDriveForm" class="elite-form">
+                    <div class="form-group">
+                        <label>Avtomobilni tanlang</label>
+                        <select id="tdCarSelect" class="elite-select" required></select>
+                    </div>
+                    <div class="form-group">
+                        <label>To'liq ismingiz</label>
+                        <input type="text" id="tdName" placeholder="Masalan: Azizbek Tursunov" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon raqamingiz</label>
+                        <input type="tel" id="tdPhone" placeholder="+998 90 123 45 67" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Sana</label>
+                            <input type="date" id="tdDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Vaqt</label>
+                            <select id="tdTime" class="elite-select" required>
+                                <option value="10:00">10:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="18:00">18:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full">Band Qilishni Tasdiqlash</button>
+                </form>
+                <div id="tdConfirmation" class="td-confirmation hidden"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WISHLIST DRAWER MODAL -->
+    <div class="modal" id="wishlistModal">
+        <div class="modal-backdrop" data-close="wishlistModal"></div>
+        <div class="modal-drawer">
+            <div class="drawer-header">
+                <h3><i class="fa-solid fa-heart gold-text"></i> SEVIMLI AVTOMOBILLAR</h3>
+                <button class="modal-close static-close" data-close="wishlistModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="drawer-body" id="wishlistBody">
+                <!-- JS orqali sevimlilar ro'yxati yuklanadi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- JavaScript fayl -->
+    <script src="script.js"></script>
+</body>
+</html>

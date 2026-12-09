@@ -1,0 +1,175 @@
+/* =========================================
+   AUTO ELITE — RESPONSIVE CSS
+   Planshet, Noutbuk va Mobil qurilmalar uchun
+========================================= */
+
+/* Katta Planshetlar va Kichik Noutbuklar (1199px gacha) */
+@media (max-width: 1199px) {
+    .hero-title {
+        font-size: 3.2rem;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .cars-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Planshetlar (991px gacha) */
+@media (max-width: 991px) {
+    .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: rgba(8, 8, 10, 0.98);
+        border-bottom: 1px solid var(--gold);
+        flex-direction: column;
+        padding: 28px 24px;
+        gap: 20px;
+        transform: translateY(-130%);
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+    }
+
+    .nav-links.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .about-grid,
+    .contact-grid,
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Mobil Qurilmalar (767px gacha) */
+@media (max-width: 767px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    #navTestDriveBtn {
+        display: none;
+    }
+
+    .hero {
+        height: 90vh;
+        min-height: 560px;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-desc {
+        font-size: 0.98rem;
+    }
+
+    .slider-arrow {
+        width: 38px;
+        height: 38px;
+    }
+
+    .slider-arrow.prev { left: 10px; }
+    .slider-arrow.next { right: 10px; }
+
+    .section-title {
+        font-size: 1.85rem;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cars-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .compare-select-box {
+        min-width: 100%;
+    }
+
+    .compare-board {
+        overflow-x: auto;
+    }
+
+    .compare-table {
+        min-width: 580px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-dialog {
+        padding: 22px 18px;
+    }
+}
+
+/* Juda kichik ekranlar (420px gacha) */
+@media (max-width: 420px) {
+    .hero-title {
+        font-size: 1.85rem;
+    }
+
+    .car-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .car-btns {
+        width: 100%;
+    }
+
+    .car-btns .btn {
+        flex: 1;
+    }
+}
